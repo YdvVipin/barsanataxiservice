@@ -84,13 +84,14 @@ function downloadVCard() {
   const vcard = [
     'BEGIN:VCARD',
     'VERSION:3.0',
-    'FN:Bharat Taxi Barsana',
+    'FN:Bharat Yadav - Bharat Taxi Barsana',
     'ORG:Bharat Taxi Barsana',
-    'TEL;TYPE=CELL:+91XXXXXXXXXX',
-    'TEL;TYPE=WORK:+91XXXXXXXXXX',
+    'N:Yadav;Bharat;;;',
+    'TEL;TYPE=CELL:+918826247950',
+    'TEL;TYPE=WORK:+918826247950',
     'ADR;TYPE=WORK:;;Barsana;Mathura;Uttar Pradesh;281405;India',
     'NOTE:Taxi service in Barsana, Mathura UP. Braj Yatra, Vrindavan, Govardhan, Agra tours.',
-    'URL:https://wa.me/91XXXXXXXXXX',
+    'URL:https://wa.me/918826247950',
     'END:VCARD'
   ].join('\n');
 
